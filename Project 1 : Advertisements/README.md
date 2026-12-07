@@ -36,3 +36,7 @@ The 3 inter-related KPIs are closely linked to the implementation of this projec
 3. To consider and normalize the dataset - we defined the numerical ages into ranges of 10 (20-30, 31-40 etc) - once this was achieved - we were able to derive greater insights into the dataset
 
 4. Other negative values such as income - for example - were not considered for a normalized condition - this is because income can be intrepreted as return on investment (ROI) on each individual advertisement - considering this - some ads can yield negative results and thus were not normalized.
+
+-------
+[1] https://data.mendeley.com/datasets/wrvjmdtjd9/1 
+Tawade, Jagadish; Kulkarni, Nitiraj (2024), “Dataset: Online Advertisement Click-Through Rates”, Mendeley Data, V1, doi: 10.17632/wrvjmdtjd9.1
